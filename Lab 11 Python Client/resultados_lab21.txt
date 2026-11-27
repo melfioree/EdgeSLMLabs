@@ -1,0 +1,1 @@
+{"risk": "high", "reason": "High temperature and humidity combined with standing water significantly increase the risk of dengue transmission."}
