@@ -1,0 +1,1 @@
+~/llama.cpp/build/bin/llama-server --model ~/models/Qwen3.5-0.8B-GGUF/Qwen3.5-0.8B-Q8_0.gguf --host 0.0.0.0 --port 8081 --jinja --reasoning off --reasoning-budget 0 --ctx-size 4096 --threads 4 --batch-size 512 --ubatch-size 64 --predict 1024 --alias qwen3.5-0.8b
