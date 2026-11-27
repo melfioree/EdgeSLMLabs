@@ -1,0 +1,4 @@
+[main] [classify] {'temp_c': 25.700000762939453, 'humidity_pct': 69.0, 'standing_water': False} -> {'risk': 'low', 'reason': 'Cool and dry conditions with no water; Aedes mosquito activity unlikely.', 'latency_ms': 9222.6}
+[main] [classify] {'temp_c': 26.5, 'humidity_pct': 66.5999984741211, 'standing_water': False} -> {'risk': 'medium', 'reason': 'Warm and humid conditions with no water present do not provide ideal breeding grounds for Aedes mosquitoes.', 'latency_ms': 9958.7}
+[main] [classify] {'temp_c': 26.5, 'humidity_pct': 62.900001525878906, 'standing_water': True} -> {'risk': 'high', 'reason': 'Warm humid conditions with standing water create ideal breeding habitat for Aedes mosquitoes.', 'latency_ms': 9418.8}
+[main] [classify] {'temp_c': 26.200000762939453, 'humidity_pct': 62.70000076293945, 'standing_water': False} -> {'risk': 'low', 'reason': 'Cool and dry conditions with no water; Aedes mosquito activity unlikely.', 'latency_ms': 10212.5}
