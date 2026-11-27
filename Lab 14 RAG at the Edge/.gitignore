@@ -1,0 +1,14 @@
+# Artigo e texto extraido (nao redistribuir)
+docs/*.pdf
+docs/*.txt
+
+# Indices gerados (reconstruidos com build_index.py)
+*.db
+
+# Logs
+logs/
+*.log
+nohup.out
+
+# Python
+__pycache__/
