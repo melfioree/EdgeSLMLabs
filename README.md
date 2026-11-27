@@ -14,7 +14,7 @@ Cada laboratório fica em sua própria pasta, com README, dependências e detalh
 | [`Lab 11: Python Client`](Lab%2011%20Python%20Client/) | Cliente Python para o llama-server local |
 | [`Lab 12: Agents SLM`](Lab%2012%20Agents%20SLM/) | Agente com ferramentas (tools) rodando na placa |
 | [`Lab 13: Physical AI`](Lab%2013%20Physical%20AI/) | Risk Classifier: SLM + sensor DHT22 + LEDs, via Bridge RPC entre MCU e MPU |
-| [`Lab 14: RAG at the Edge`](Lab%2014%20RAG%20at%20the%20Edge/) | RAG na borda: embeddings, busca por similaridade, base de conhecimento a partir de PDF e avaliação da recuperação (em andamento) |
+| [`Lab 14: RAG at the Edge`](Lab%2014%20RAG%20at%20the%20Edge/) | RAG na borda: embeddings, busca por similaridade, base de conhecimento a partir de PDF e avaliação da recuperação |
 
 ## Hardware
 
@@ -46,6 +46,6 @@ Lab repository for Part 2 of IESTI05 – Machine Learning System Engineering (UN
 * Lab 11: Python client for the local llama-server.
 * Lab 12: tool-using agent running on the board. 
 * Lab 13: Risk Classifier combining an SLM, a DHT22 sensor and LEDs through Bridge RPC between the MCU and the MPU.
-* Lab 14 (in progress): RAG at the edge, with embeddings, similarity search and a PDF knowledge base.
+* Lab 14: RAG at the edge, with embeddings, similarity search and a PDF knowledge base.
 
 Each lab has its own folder, README and dependencies.
