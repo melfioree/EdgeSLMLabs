@@ -16,20 +16,22 @@ Cada laboratório fica em sua própria pasta, com README, dependências e detalh
 | [`Lab 13: Physical AI`](Lab%2013%20Physical%20AI/) | Risk Classifier: SLM + sensor DHT22 + LEDs, via Bridge RPC entre MCU e MPU |
 | [`Lab 14: RAG at the Edge`](Lab%2014%20RAG%20at%20the%20Edge/) | RAG na borda: embeddings, busca por similaridade, base de conhecimento a partir de PDF e avaliação da recuperação |
 
+Cada laboratório tem um relatório com mais detalhes do projeto (testes, resultados e análises).
+
 ## Hardware
 
 Arduino UNO Q: MPU Qualcomm Dragonwing QRB2210 (Linux), MCU STM32U585, 4 GB LPDDR4 e 32 GB eMMC. As dependências e as versões mudam de laboratório para laboratório e estão descritas no README de cada pasta.
 
 ## Créditos
 
-Os laboratórios seguem o livro e o material do curso do Prof. Marcelo Rovai, e o código foi adaptado e executado por mim:
+Os laboratórios seguem o livro e o material do curso do Prof. Marcelo Rovai. 
 
 - **Marcelo Rovai**, [*Generative AI at the Edge*](https://mjrovai.github.io/genai-uno-q/) (livro-texto da disciplina), base dos roteiros e do código dos laboratórios.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp), motor de inferência usado nos laboratórios.
 - Modelos de linguagem da família Qwen (Qwen Team), usados nos testes e nas aplicações.
 - Plataforma Arduino UNO Q e Arduino App Lab (Arduino).
 
-Código autoral deste repositório: licença MIT (ver [`LICENSE`](LICENSE)). Os modelos e as bibliotecas de terceiros mantêm suas próprias licenças.
+Os códigos-base vêm do repositório do Prof. Rovai ([Mjrovai/ARDUINO-UNO-Q](https://github.com/Mjrovai/ARDUINO-UNO-Q)), licenciado sob GPL v3.0, e o código derivado deles mantém essa licença. Os arquivos de minha autoria (como READMEs e relatórios) seguem a licença MIT. Os modelos e as bibliotecas de terceiros mantêm suas próprias licenças.
 
 ## Autora
 
