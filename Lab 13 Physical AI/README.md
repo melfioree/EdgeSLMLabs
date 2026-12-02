@@ -2,7 +2,7 @@
 
 Risk Classifier: um classificador de risco de dengue que roda inteiro na UNO Q. A MCU lê um DHT22 (temperatura e umidade) e um botão (água parada); o Qwen3.5-0.8B classifica o risco e a MCU acende um LED verde (low), amarelo (medium) ou vermelho (high).
 
-![Circuito montado](docs/foto_circuito.jpeg)
+![Circuito montado](docs/foto_circuito.jpg)
 
 ## Conteúdo
 
