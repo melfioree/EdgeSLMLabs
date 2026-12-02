@@ -29,7 +29,7 @@ Os laboratórios seguem o livro e o material do curso do Prof. Marcelo Rovai, e 
 - Modelos de linguagem da família Qwen (Qwen Team), usados nos testes e nas aplicações.
 - Plataforma Arduino UNO Q e Arduino App Lab (Arduino).
 
-Código autoral deste repositório: licença MIT (ver [`LICENSE`](LICENSE)). Os modelos e as bibliotecas de terceiros mantêm suas próprias licenças.
+Código sob licença MIT. Os modelos e as bibliotecas de terceiros mantêm suas próprias licenças.
 
 ## Autora
 
